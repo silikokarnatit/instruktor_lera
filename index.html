@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инструктор по сноуборду | Личный бренд</title>
+    <style>
+        /* Базовые стили и плавная прокрутка */
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Навигация */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 15px 0;
+        }
+        .navbar ul li { margin: 0 15px; }
+        .navbar ul li a {
+            text-decoration: none;
+            color: #0056b3;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .navbar ul li a:hover { color: #ff6600; }
+
+        /* Секции */
+        section {
+            padding: 100px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        h1, h2 { color: #0056b3; }
+
+        /* Главная */
+        #home {
+            background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+            padding-top: 150px;
+        }
+        #home img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            margin-bottom: 20px;
+        }
+
+        /* Обо мне */
+        #about { background-color: #fff; }
+
+        /* Галерея (CSS Grid) */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover { transform: scale(1.05); }
+
+        /* Форма */
+        #contacts { background-color: #fff; }
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+            gap: 15px;
+        }
+        input, textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        button {
+            padding: 12px;
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover { background-color: #003d82; }
+
+        /* Футер */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        footer a {
+            color: #4da6ff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer a:hover { text-decoration: underline; }
+        .socials { margin: 15px 0; }
+
+        /* Адаптивность для мобильных */
+        max-width: 600px {
+            .navbar ul { flex-direction: column; padding: 10px 0; }
+            .navbar ul li { margin: 5px 0; }
+            section { padding: 80px 15px; }
+            #home { padding-top: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Меню навигации -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a
+href="#portfolio">Галерея</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- Главная -->
+    <section id="home">
+        <!-- Замени avatar.jpg на свое фото -->
+        <img src="avatar.jpg" alt="Мое фото">
+        <h1>Покоряй горы с комфортом</h1>
+        <p>Профессиональный инструктор по сноуборду. Поставлю технику, уберу страх и покажу лучшие места на склонах!</p>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about">
+        <h2>Обо мне и моем подходе</h2>
+        <p>
+            Привет! Меня зовут Лера, и я живу горами уже более 7 лет. Мой опыт катания — это не просто спуски по трассам, это понимание доски, снега и психологии ученика. 
+            Я работаю как с новичками, которые впервые встают на сноуборд, так и с теми, кто хочет прокачать свою технику и уверенно чувствовать себя на сложных склонах. 
+            Мой подход — это безопасность, индивидуальная программа и отличное настроение на каждом занятии. 
+            А еще у меня есть секретное преимущество: во время наших спусков в лесных зонах мы часто встречаем диких лисичек! Это добавляет особую магию в процесс обучения. Присоединяйся — будет не только полезно, но и невероятно красиво!
+        </p>
+    </section>
+
+    <!-- Галерея -->
+    <section id="portfolio">
+        <h2>Моменты со склонов</h2>
+        <div class="gallery">
+            <!-- Замени photo1,2,3 на свои фото -->
+            <img src="photo1.jpg" alt="Сноуборд 1">
+            <img src="photo2.jpg" alt="Сноуборд 2">
+            <img src="photo3.jpg" alt="Лисичка">
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts">
+        <h2>Записаться на занятие</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Валерия" required>
+            <input type="email" id="email" placeholder="petroriya190708@gmail.com" required>
+            <textarea id="message" placeholder="Уровень катания, пожелания..." rows="4" required></textarea>
+            <button type="submit">Отправить заявку</button>
+        </form>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <p>&copy; 2024 Инструктор по сноуборду. Все права защищены.</p>
+        <div class="socials">
+            <!-- Замени ссылки на свои -->
+            <a href="https://t.me/silikokarnatit" target="_blank">Telegram</a>
+            <a href="https://vk.com/samsori02" target="_blank">ВКонтакте</a>
+        </div>
+        <p>
+            <!-- Замени на свой номер и почту -->
+            <a href="tel:+79674760765">+7 (967) 476-07-65</a> | 
+            <a href="mailto:petroriya190708@gmail.com">petroriya190708@gmail.com</a>
+        </p>
+    </footer>
+
+    <!-- Скрипт для проверки формы -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Отменяем перезагрузку страницы
+            
+            const email = document.getElementById('email').value;
+            
+            // Проверка на наличие символа @
+            if (!email.includes('@')) {
+                alert('Ошибка: Email должен содержать символ @');
+            } else {
+                alert('Спасибо! Ваша заявка отправлена. Я свяжусь с вами в ближайшее время.');
+                this.reset(); // Очищаем форму
+            }
+        });
+    </script>
+</body>
+</html>
